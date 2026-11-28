@@ -54,7 +54,7 @@ const HomePage = ({ startAnimationEnd, endAnimation, setEndAnimation }) => {
         <div className="home-page-profile-info" />
       </div>
       <div className="home-page-image-container">
-        <img className="face-image" src={Face} alt="face" />
+        <img className="face-image" src={Face} alt="Portrait of Adam Andrysiak" />
       </div>
     </div>
   );
