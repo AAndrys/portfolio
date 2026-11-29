@@ -1,18 +1,17 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.6a4b2084.css",
-    "main.js": "/portfolio/static/js/main.bb6d808b.js",
+    "main.css": "/portfolio/static/css/main.d2eb8ad5.css",
+    "main.js": "/portfolio/static/js/main.e3791bca.js",
     "static/js/377.b701d775.chunk.js": "/portfolio/static/js/377.b701d775.chunk.js",
     "static/media/twarz_black.png": "/portfolio/static/media/twarz_black.3fb961517d96b765af67.png",
     "static/media/booksona.png": "/portfolio/static/media/booksona.cc53a2af3e505ac664e7.png",
-    "static/media/h&m.png": "/portfolio/static/media/h&m.ca6f948466fd67acf03e.png",
-    "static/media/rtbhousegaming.png": "/portfolio/static/media/rtbhousegaming.97a63f5856575b39efa4.png",
-    "static/media/recruitment_task.png": "/portfolio/static/media/recruitment_task.8034c015466d65339940.png",
-    "static/media/superunion.png": "/portfolio/static/media/superunion.0fec72131c9e59f28343.png",
-    "static/media/covido.png": "/portfolio/static/media/covido.ecc94b0701b52d7091f1.png",
     "static/media/gradient.png": "/portfolio/static/media/gradient.41c6db5ab4d7d28a0219.png",
-    "static/media/tapi.png": "/portfolio/static/media/tapi.a89e672a4376cb29dff5.png",
-    "static/media/nowherehq.png": "/portfolio/static/media/nowherehq.69feae53173709565cc0.png",
+    "static/media/humanbranddna.png": "/portfolio/static/media/humanbranddna.afe3617ac6a2347d0d77.png",
+    "static/media/designbridge.png": "/portfolio/static/media/designbridge.234821d1549d73072c1b.png",
+    "static/media/kinder.png": "/portfolio/static/media/kinder.2d588a3e2fac95f22b05.png",
+    "static/media/humanculture.png": "/portfolio/static/media/humanculture.444d297bae913cac584a.png",
+    "static/media/haven.png": "/portfolio/static/media/haven.f928ae3a2b5aef0c2c64.png",
+    "static/media/mutuum.png": "/portfolio/static/media/mutuum.fa66bb571b3061703543.png",
     "index.html": "/portfolio/index.html",
     "static/media/slick.svg": "/portfolio/static/media/slick.2630a3e3eab21c607e21.svg",
     "static/media/slick.eot": "/portfolio/static/media/slick.a4e97f5a2a64f0ab1323.eot",
@@ -23,12 +22,12 @@
     "static/media/rect_lines.svg": "/portfolio/static/media/rect_lines.61af50efa6adf736ca6f.svg",
     "static/media/squares.svg": "/portfolio/static/media/squares.16b7fcfbc64c1fcb715891db8de8d752.svg",
     "static/media/close-icon.svg": "/portfolio/static/media/close-icon.98040afd23d57b85cca0af36e4f1a4dd.svg",
-    "main.6a4b2084.css.map": "/portfolio/static/css/main.6a4b2084.css.map",
-    "main.bb6d808b.js.map": "/portfolio/static/js/main.bb6d808b.js.map",
+    "main.d2eb8ad5.css.map": "/portfolio/static/css/main.d2eb8ad5.css.map",
+    "main.e3791bca.js.map": "/portfolio/static/js/main.e3791bca.js.map",
     "377.b701d775.chunk.js.map": "/portfolio/static/js/377.b701d775.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.6a4b2084.css",
-    "static/js/main.bb6d808b.js"
+    "static/css/main.d2eb8ad5.css",
+    "static/js/main.e3791bca.js"
   ]
 }
