@@ -57,8 +57,7 @@ const Technologies = () => {
   return (
     <Layout title="Technologies" id="Technologies" bottomLine={false}>
       <p>
-        Technologies that I have learned to a varying degree or that I have had contact with in any
-        projects.
+        Languages, frameworks and tools I use across web, mobile, backend and AI-powered products.
       </p>
       <div ref={wrapperRef} className="technologies-wrapper">
         <div key={`${resizeCount}`} style={{ width: window.innerWidth }}>

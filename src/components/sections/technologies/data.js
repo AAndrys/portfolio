@@ -1,4 +1,3 @@
-import CIcon from '../../Icons/C';
 import CssIcon from '../../Icons/Css';
 import FileIcon from '../../Icons/File';
 import GitIcon from '../../Icons/Git';
@@ -8,24 +7,36 @@ import NextIcon from '../../Icons/Next';
 import NodeIcon from '../../Icons/Node';
 import ReactIcon from '../../Icons/React';
 import ThreeIcon from '../../Icons/Three';
-import VueIcon from '../../Icons/Vue';
 import GsapIcon from '../../Icons/Gsap';
 import MongoDBIcon from '../../Icons/Mongodb';
 import ReduxIcon from '../../Icons/Redux';
 import TypescriptIcon from '../../Icons/Typescript';
 import FramerMotionIcon from '../../Icons/FramerMotion';
+import CIcon from '../../Icons/C';
 
 export const SLIDER_ITEMS = [
+  {
+    title: 'TypeScript',
+    image: TypescriptIcon
+  },
   {
     title: 'JavaScript',
     image: JsIcon
   },
   {
-    title: 'React',
-    image: ReactIcon
+    title: 'Python',
+    image: FileIcon
   },
   {
-    title: 'React Native',
+    title: 'SQL',
+    image: FileIcon
+  },
+  {
+    title: 'C#',
+    image: CIcon
+  },
+  {
+    title: 'React',
     image: ReactIcon
   },
   {
@@ -33,12 +44,56 @@ export const SLIDER_ITEMS = [
     image: NextIcon
   },
   {
+    title: 'React Native',
+    image: ReactIcon
+  },
+  {
     title: 'Node.js',
+    image: NodeIcon
+  },
+  {
+    title: 'NestJS',
     image: NodeIcon
   },
   {
     title: 'Express.js',
     image: NodeIcon
+  },
+  {
+    title: 'GraphQL',
+    image: FileIcon
+  },
+  {
+    title: 'PostgreSQL',
+    image: FileIcon
+  },
+  {
+    title: 'MongoDB',
+    image: MongoDBIcon
+  },
+  {
+    title: 'Redis',
+    image: FileIcon
+  },
+  {
+    title: 'Docker',
+    image: FileIcon
+  },
+  {
+    title: 'GCP',
+    image: FileIcon
+  },
+  {
+    title: 'OpenAI / LLM',
+    image: FileIcon
+  },
+  {
+    title: 'Redux',
+    image: ReduxIcon
+  },
+  {
+    title: 'TanStack Query',
+    image: ReactIcon
   },
   {
     title: 'HTML5',
@@ -49,55 +104,23 @@ export const SLIDER_ITEMS = [
     image: CssIcon
   },
   {
-    title: 'Styled-components',
-    image: FileIcon
-  },
-  {
-    title: 'Framer motion',
-    image: FramerMotionIcon
+    title: 'Tailwind CSS',
+    image: CssIcon
   },
   {
     title: 'Three.js',
     image: ThreeIcon
   },
   {
-    title: 'Vue.js',
-    image: VueIcon
-  },
-  {
-    title: 'Git',
-    image: GitIcon
-  },
-  {
-    title: 'C',
-    image: CIcon
-  },
-  // {
-  //   title: 'C++',
-  //   image: CIcon
-  // },
-  {
-    title: 'C#',
-    image: CIcon
-  },
-  {
-    title: 'Bash',
-    image: FileIcon
-  },
-  {
     title: 'GSAP',
     image: GsapIcon
   },
   {
-    title: 'MongoDB',
-    image: MongoDBIcon
+    title: 'Framer Motion',
+    image: FramerMotionIcon
   },
   {
-    title: 'Redux',
-    image: ReduxIcon
-  },
-  {
-    title: 'Typescript',
-    image: TypescriptIcon
+    title: 'Git',
+    image: GitIcon
   }
 ];

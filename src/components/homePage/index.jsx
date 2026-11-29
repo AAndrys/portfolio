@@ -49,7 +49,7 @@ const HomePage = ({ startAnimationEnd, endAnimation, setEndAnimation }) => {
       <div className="home-page-main-content">
         <div className="home-page-profile">
           <h1>ADAM ANDRYSIAK</h1>
-          <h6>JavaScript Developer</h6>
+          <h6>Software Engineer</h6>
         </div>
         <div className="home-page-profile-info" />
       </div>

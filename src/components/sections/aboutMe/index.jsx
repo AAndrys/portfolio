@@ -19,13 +19,17 @@ const AboutMe = () => {
       <div ref={wrapperRef} className="about-wrapper">
         <p>
           Hello, my name is Adam. I am {calculateYears(new Date(BIRTHDAY_DATE))} years old and I am
-          from Poland. As you can see I am a JavaScript developer, and this is what I love so much!
-          Too much time spent on learning, a lot of bad code and failures caused me resistant on
-          defeat. Working with a large amount of code lines, experience from other teammates and a
-          lot of overnight coding gave me more professionalism. I gain more and more skills every
-          day.
+          from Poland. I am a Software Engineer with {calculateYears(new Date(EXPERIENCE_DATE))}+
+          years of commercial experience designing, developing and maintaining complex software
+          across the entire application stack.
           <br />
-          <strong>Programming is my hobby and I love it!</strong>
+          <br />
+          I build scalable web and mobile applications, distributed systems and AI-powered
+          solutions, including LLM integrations. I combine hands-on engineering with system design,
+          technical leadership and end-to-end ownership of business-critical features — from
+          planning and implementation to production deployment and maintenance.
+          <br />
+          <strong>Engineering is my craft, and I take full ownership of what I ship.</strong>
         </p>
 
         <div className="about-amounts-container">
