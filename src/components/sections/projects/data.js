@@ -1,10 +1,10 @@
 import Booksona from '../../../assets/images/projects/booksona.png';
-import DesignBridge from '../../../assets/images/projects/designbridge.png';
-import Haven from '../../../assets/images/projects/haven.png';
-import HumanBrandDna from '../../../assets/images/projects/humanbranddna.png';
-import HumanCulture from '../../../assets/images/projects/humanculture.png';
-import Kinder from '../../../assets/images/projects/kinder.png';
-import Mutuum from '../../../assets/images/projects/mutuum.png';
+import DesignBridge from '../../../assets/images/projects/designbridge.webp';
+import Haven from '../../../assets/images/projects/haven.webp';
+import HumanBrandDna from '../../../assets/images/projects/humanbranddna.webp';
+import HumanCulture from '../../../assets/images/projects/humanculture.webp';
+import Kinder from '../../../assets/images/projects/kinder.webp';
+import Mutuum from '../../../assets/images/projects/mutuum.webp';
 
 export const SLIDER_ITEMS = [
   {
@@ -28,6 +28,7 @@ export const SLIDER_ITEMS = [
     title: 'Design Bridge',
     description: 'International brand platform',
     image: DesignBridge,
+    imagePosition: 'left center',
     sections: [
       {
         title: 'Role',
@@ -45,6 +46,7 @@ export const SLIDER_ITEMS = [
     title: 'Human Brand DNA',
     description: 'Commercial web application',
     image: HumanBrandDna,
+    imagePosition: 'left center',
     sections: [
       {
         title: 'Role',
@@ -62,6 +64,7 @@ export const SLIDER_ITEMS = [
     title: 'Mutuum',
     description: 'Production web product',
     image: Mutuum,
+    imagePosition: 'left center',
     sections: [
       {
         title: 'Role',
