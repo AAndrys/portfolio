@@ -63,11 +63,11 @@ const Projects = () => {
 
   return (
     <Layout title="Projects" id="Projects" bottomLine={false}>
-      <p>A few examples projects in which I participated or I have made.</p>
+      <p>Selected commercial products I helped design, build and ship to production.</p>
       <div ref={wrapperRef} className="projects-wrapper">
         <div key={`${resizeCount}`} style={{ width: window.innerWidth }}>
           <Slider ref={sliderRef} {...settings}>
-            {SLIDER_ITEMS.map(({ title, description, image }, index) => (
+            {SLIDER_ITEMS.map(({ title, description, image, imagePosition }, index) => (
               <div
                 key={title + index}
                 className="slider-item"
@@ -80,7 +80,12 @@ const Projects = () => {
                 }}
               >
                 <div className="slider-item-image" role="presentation">
-                  <img src={image} alt={title} loading="lazy" />
+                  <img
+                    src={image}
+                    alt={title}
+                    loading="lazy"
+                    style={imagePosition ? { objectPosition: imagePosition } : undefined}
+                  />
                 </div>
                 <div className="slider-item-title">
                   <h6>{title}</h6>

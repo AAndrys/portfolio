@@ -1,201 +1,135 @@
-import Tapi from '../../../assets/images/projects/tapi.png';
-import Covido from '../../../assets/images/projects/covido.png';
-import RecruitmentTask from '../../../assets/images/projects/recruitment_task.png';
-import Hm from '../../../assets/images/projects/h&m.png';
-import Nowhere from '../../../assets/images/projects/nowherehq.png';
-import Superunion from '../../../assets/images/projects/superunion.png';
 import Booksona from '../../../assets/images/projects/booksona.png';
-import RtbHouseGaming from '../../../assets/images/projects/rtbhousegaming.png';
+import DesignBridge from '../../../assets/images/projects/designbridge.webp';
+import Haven from '../../../assets/images/projects/haven.webp';
+import HumanBrandDna from '../../../assets/images/projects/humanbranddna.webp';
+import HumanCulture from '../../../assets/images/projects/humanculture.webp';
+import Kinder from '../../../assets/images/projects/kinder.webp';
+import Mutuum from '../../../assets/images/projects/mutuum.webp';
 
 export const SLIDER_ITEMS = [
   {
-    title: 'Tapi',
-    description: 'My own web application',
-    image: Tapi,
+    title: 'Human Culture',
+    description: 'Commercial web platform',
+    image: HumanCulture,
     sections: [
-      // {
-      //   title: 'About',
-      //   description:
-      //     'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.'
-      // },
       {
-        title: 'Duration',
-        description: '6 months'
-      },
-      {
-        title: 'Technologies',
-        description: 'React.js, Express.js, SCSS, MongoDB, Redux'
+        title: 'Role',
+        description:
+          'End-to-end delivery of a production web application — architecture, implementation and maintenance.'
       },
       {
         title: 'Link',
         description:
-          '<a target="_blank" rel="noreferrer" title="https://tapi-5h1r.onrender.com/" href="https://tapi-5h1r.onrender.com/">Click here!</a>'
+          '<a target="_blank" rel="noreferrer" title="https://humanculture.com" href="https://humanculture.com">humanculture.com</a>'
       }
     ]
   },
   {
-    title: 'Superunion',
-    description: 'Company project',
-    image: Superunion,
+    title: 'Design Bridge',
+    description: 'International brand platform',
+    image: DesignBridge,
+    imagePosition: 'left center',
     sections: [
-      // {
-      //   title: 'About',
-      //   description:
-      //     'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.'
-      // },
       {
-        title: 'Duration',
-        description: '12 months'
-      },
-      {
-        title: 'Technologies',
+        title: 'Role',
         description:
-          'Next.js, Styled-components, Framer Motion, GlobalState, Strapi, MySQL, Three.js'
+          'Complex web experience for an international client, focused on performance, motion and maintainable frontend architecture.'
       },
       {
         title: 'Link',
         description:
-          '<a target="_blank" rel="noreferrer" title="https://www.superunion.com" href="https://www.superunion.com">Click here!</a>'
+          '<a target="_blank" rel="noreferrer" title="https://www.designbridge.com" href="https://www.designbridge.com">designbridge.com</a>'
+      }
+    ]
+  },
+  {
+    title: 'Human Brand DNA',
+    description: 'Commercial web application',
+    image: HumanBrandDna,
+    imagePosition: 'left center',
+    sections: [
+      {
+        title: 'Role',
+        description:
+          'Designed and delivered a scalable frontend with reusable components, SEO and accessibility in mind.'
+      },
+      {
+        title: 'Link',
+        description:
+          '<a target="_blank" rel="noreferrer" title="https://humanbranddna.com" href="https://humanbranddna.com">humanbranddna.com</a>'
+      }
+    ]
+  },
+  {
+    title: 'Mutuum',
+    description: 'Production web product',
+    image: Mutuum,
+    imagePosition: 'left center',
+    sections: [
+      {
+        title: 'Role',
+        description:
+          'Full-stack delivery of business-critical features, integrations and production maintenance.'
+      },
+      {
+        title: 'Link',
+        description:
+          '<a target="_blank" rel="noreferrer" title="https://www.mutuum.com" href="https://www.mutuum.com">mutuum.com</a>'
+      }
+    ]
+  },
+  {
+    title: 'Kinder Mario',
+    description: 'Interactive brand experience',
+    image: Kinder,
+    sections: [
+      {
+        title: 'Role',
+        description:
+          'Advanced interactive experience with animations and graphical visualizations for a global brand.'
+      },
+      {
+        title: 'Link',
+        description:
+          '<a target="_blank" rel="noreferrer" title="https://mario.kinder.com" href="https://mario.kinder.com">mario.kinder.com</a>'
+      }
+    ]
+  },
+  {
+    title: 'Haven',
+    description: 'Insurance web platform',
+    image: Haven,
+    sections: [
+      {
+        title: 'Role',
+        description:
+          'Business-critical web application work for an international client, including implementation and production support.'
+      },
+      {
+        title: 'Link',
+        description:
+          '<a target="_blank" rel="noreferrer" title="https://haven.suncorp.com.au" href="https://haven.suncorp.com.au">haven.suncorp.com.au</a>'
       }
     ]
   },
   {
     title: 'Booksona',
-    description: 'Company project',
+    description: 'Interactive web experience',
     image: Booksona,
     sections: [
-      // {
-      //   title: 'About',
-      //   description:
-      //     'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.'
-      // },
       {
-        title: 'Duration',
-        description: '3.5 months'
+        title: 'Role',
+        description:
+          'Interactive product experience with motion, parallax and a maintainable Next.js frontend.'
       },
       {
         title: 'Technologies',
-        description: 'Next.js, Styled-components, Framer Motion, GlobalState, Parallax'
+        description: 'Next.js, Styled-components, Framer Motion'
       },
       {
         title: 'Link',
         description:
-          '<a target="_blank" rel="noreferrer" title="https://www.discoveryourbooksona.com" href="https://www.discoveryourbooksona.com">Click here!</a>'
-      }
-    ]
-  },
-  {
-    title: 'RTB House Gaming',
-    description: 'Company project',
-    image: RtbHouseGaming,
-    sections: [
-      // {
-      //   title: 'About',
-      //   description:
-      //     'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.'
-      // },
-      {
-        title: 'Duration',
-        description: '6 months'
-      },
-      {
-        title: 'Technologies',
-        description: 'Next.js, Styled-components, Framer Motion, Strapi, MySQL, Three.js'
-      },
-      {
-        title: 'Link',
-        description:
-          '<a target="_blank" rel="noreferrer" title="https://gaming.rtbhouse.com/" href="https://gaming.rtbhouse.com/">Click here!</a>'
-      }
-    ]
-  },
-  {
-    title: 'Recruitment Task',
-    description: 'Project for recruitment purpose',
-    image: RecruitmentTask,
-    sections: [
-      // {
-      //   title: 'About',
-      //   description:
-      //     'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.'
-      // },
-      {
-        title: 'Duration',
-        description: '1 week'
-      },
-      {
-        title: 'Technologies',
-        description: 'Next.js, Styled-components'
-      },
-      {
-        title: 'Link',
-        description:
-          '<a target="_blank" rel="noreferrer" title="https://twojpsycholog-recruitment-task-fvovf5wch-aandrys.vercel.app/" href="https://twojpsycholog-recruitment-task-fvovf5wch-aandrys.vercel.app/">Click here!</a>'
-      }
-    ]
-  },
-  {
-    title: 'Simone Rocha x H&M',
-    description: 'Company project',
-    image: Hm,
-    sections: [
-      // {
-      //   title: 'About',
-      //   description:
-      //     'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.'
-      // },
-      {
-        title: 'Duration',
-        description: '4 months'
-      },
-      {
-        title: 'Technologies',
-        description: 'Next.js, Styled-components, Strapi, MySQL, 8th Wall, Three.js'
-      }
-    ]
-  },
-  {
-    title: 'Nowhere',
-    description: 'Company project',
-    image: Nowhere,
-    sections: [
-      // {
-      //   title: 'About',
-      //   description:
-      //     'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.'
-      // },
-      {
-        title: 'Duration',
-        description: 'Few changes'
-      },
-      {
-        title: 'Technologies',
-        description: 'Next.js, Styled-components, Strapi, MySQL, Three.js'
-      },
-      {
-        title: 'Link',
-        description:
-          '<a target="_blank" rel="noreferrer" title="https://www.nowherehq.com/" href="https://www.nowherehq.com/">Click here!</a>'
-      }
-    ]
-  },
-  {
-    title: 'Covido',
-    description: 'My own android application',
-    image: Covido,
-    sections: [
-      // {
-      //   title: 'About',
-      //   description:
-      //     'Contrary to popular belief, Lorem Ipsum is not simply random text. It has roots in a piece of classical Latin literature from 45 BC, making it over 2000 years old.'
-      // },
-      {
-        title: 'Duration',
-        description: '4 months'
-      },
-      {
-        title: 'Technologies',
-        description: 'React Native, React Navigation, Redux'
+          '<a target="_blank" rel="noreferrer" title="https://www.discoveryourbooksona.com" href="https://www.discoveryourbooksona.com">discoveryourbooksona.com</a>'
       }
     ]
   }

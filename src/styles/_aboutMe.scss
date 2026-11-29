@@ -8,7 +8,7 @@
     content: '';
     position: absolute;
     width: 180px;
-    top: 350px;
+    top: 420px;
     left: -13%;
     height: 1px;
     background-color: rgba(255, 255, 255, 0.2);
@@ -35,7 +35,7 @@
 @include media('md') {
   .about-wrapper {
     &::after {
-      top: 370px;
+      top: 440px;
     }
 
     &::before {
@@ -54,7 +54,7 @@
   .about-wrapper {
     &::after {
       width: 360px;
-      top: 320px;
+      top: 400px;
     }
 
     &::before {
