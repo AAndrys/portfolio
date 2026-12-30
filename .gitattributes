@@ -2,3 +2,7 @@
 *.png filter=lfs diff=lfs merge=lfs -text
 *.svg filter=lfs diff=lfs merge=lfs -text
 *.webp filter=lfs diff=lfs merge=lfs -text
+# Plain files, not Git LFS
+src/assets/images/projects/santatime.webp -filter -diff -merge
+src/assets/images/projects/pairlane.webp -filter -diff -merge
+src/assets/images/projects/storebrain.webp -filter -diff -merge
