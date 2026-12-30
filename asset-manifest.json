@@ -1,13 +1,17 @@
 {
   "files": {
-    "main.css": "/portfolio/static/css/main.91bad2a9.css",
-    "main.js": "/portfolio/static/js/main.c33af9f5.js",
+    "main.css": "/portfolio/static/css/main.ac2278f7.css",
+    "main.js": "/portfolio/static/js/main.6a8c6487.js",
     "static/js/377.b701d775.chunk.js": "/portfolio/static/js/377.b701d775.chunk.js",
+    "static/media/santatime.mp4": "/portfolio/static/media/santatime.73b8b3310e38b63b1adf.mp4",
     "static/media/twarz_black.png": "/portfolio/static/media/twarz_black.3fb961517d96b765af67.png",
     "static/media/booksona.png": "/portfolio/static/media/booksona.cc53a2af3e505ac664e7.png",
+    "static/media/santatime.webp": "/portfolio/static/media/santatime.27dbdcc2d6473739627d.webp",
     "static/media/humanbranddna.webp": "/portfolio/static/media/humanbranddna.d0877c897eb4dea247c9.webp",
+    "static/media/pairlane.webp": "/portfolio/static/media/pairlane.136ec6b5c2ac3dec921c.webp",
     "static/media/designbridge.webp": "/portfolio/static/media/designbridge.ab89385f88daddb9a464.webp",
     "static/media/mutuum.webp": "/portfolio/static/media/mutuum.5065f3c7b2fbdc75a7a0.webp",
+    "static/media/storebrain.webp": "/portfolio/static/media/storebrain.289348a4e228c11371dc.webp",
     "static/media/kinder.webp": "/portfolio/static/media/kinder.c93c93b9b906d8ff2c25.webp",
     "static/media/humanculture.webp": "/portfolio/static/media/humanculture.04bad21a8f36b8c27c13.webp",
     "static/media/haven.webp": "/portfolio/static/media/haven.acf3c2970543e7e42974.webp",
@@ -20,14 +24,15 @@
     "static/media/github.svg": "/portfolio/static/media/github.6c8bfb5dfa30506fa7c1222ec8bb23ad.svg",
     "static/media/linkedin.svg": "/portfolio/static/media/linkedin.5e140a4aec3b7c9b94989ab6c1ce9b6f.svg",
     "static/media/rect_lines.svg": "/portfolio/static/media/rect_lines.61af50efa6adf736ca6f.svg",
+    "static/media/santatime.vtt": "/portfolio/static/media/santatime.578e7caa0bcd67f8cc56.vtt",
     "static/media/squares.svg": "/portfolio/static/media/squares.16b7fcfbc64c1fcb715891db8de8d752.svg",
     "static/media/close-icon.svg": "/portfolio/static/media/close-icon.98040afd23d57b85cca0af36e4f1a4dd.svg",
-    "main.91bad2a9.css.map": "/portfolio/static/css/main.91bad2a9.css.map",
-    "main.c33af9f5.js.map": "/portfolio/static/js/main.c33af9f5.js.map",
+    "main.ac2278f7.css.map": "/portfolio/static/css/main.ac2278f7.css.map",
+    "main.6a8c6487.js.map": "/portfolio/static/js/main.6a8c6487.js.map",
     "377.b701d775.chunk.js.map": "/portfolio/static/js/377.b701d775.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.91bad2a9.css",
-    "static/js/main.c33af9f5.js"
+    "static/css/main.ac2278f7.css",
+    "static/js/main.6a8c6487.js"
   ]
 }
