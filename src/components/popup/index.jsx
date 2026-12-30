@@ -7,7 +7,7 @@ import ExitIcon from '../exitIcon';
 
 const Popup = ({
   isOpen,
-  itemData: { title, sections = [{ title: '', description: '' }], image },
+  itemData: { title, sections = [{ title: '', description: '' }], image, video, captions },
   onExitClick
 }) => {
   const [isOpenPopup, setIsOpenPopup] = useState(false);
@@ -45,7 +45,13 @@ const Popup = ({
       <ExitIcon onClick={onExitClick} />
       <div className="popup-items-container">
         <h1>{title}</h1>
-        <img src={image} alt={`${title}-image`} />
+        {video ? (
+          <video src={video} poster={image} controls playsInline preload="none" title={title}>
+            {captions && <track kind="captions" src={captions} srcLang="en" label="English" />}
+          </video>
+        ) : (
+          <img src={image} alt={`${title}-image`} />
+        )}
         <div className="content">
           {sections.map(({ title, description }, index) => (
             <Fragment key={`${title}-${index}`}>
